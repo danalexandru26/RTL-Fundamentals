@@ -1,0 +1,87 @@
+# =============================================================================
+#  .gitignore for a Vivado (SystemVerilog) project
+#  Keep:   Fundamentals.xpr, Fundamentals.srcs/ (RTL, XDC, testbenches),
+#          IP/BD definitions (.xci/.bd), Tcl scripts, docs
+#  Ignore: everything Vivado regenerates
+# =============================================================================
+
+# --- Vivado generated project directories ------------------------------------
+*.cache/
+*.runs/
+*.sim/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.tmp/
+.Xil/
+NA/
+
+# --- Logs, journals and backups ----------------------------------------------
+*.jou
+*.log
+*.str
+*.backup.*
+vivado*.jou
+vivado*.log
+vivado_pid*.str
+webtalk*
+usage_statistics_webtalk.*
+hs_err_pid*.log
+
+# --- Simulation outputs (XSim / ModelSim / Questa) ---------------------------
+xsim.dir/
+*.wdb
+*.vcd
+*.fst
+*.pb
+xvlog.*
+xelab.*
+xsim.*
+!*.wcfg
+transcript
+work/
+modelsim.ini
+vsim.wlf
+*.wlf
+
+# --- Implementation / build outputs ------------------------------------------
+*.dcp
+*.bit
+*.bin
+*.mcs
+*.prm
+*.ltx
+*.rpt
+*.rpx
+*.xsa
+*.hwdef
+*.sysdef
+
+# --- IP / Block design generated files (keep .xci / .bd themselves) ----------
+*.srcs/**/ip/**/*.dcp
+*.srcs/**/ip/**/*_stub.v
+*.srcs/**/ip/**/*_stub.vhdl
+*.srcs/**/ip/**/*_sim_netlist.*
+*.srcs/**/ip/**/*_funcsim.*
+*.srcs/**/bd/**/hdl/
+*.srcs/**/bd/**/ip/
+*.srcs/**/bd/**/ui/
+*.srcs/**/bd/**/sim/
+*.srcs/**/bd/**/synth/
+*.srcs/**/bd/**/hw_handoff/
+*.srcs/**/bd/**/ipshared/
+
+# --- Vitis / SDK (if the PS side is ever used) -------------------------------
+*.sdk/
+.metadata/
+_ide/
+RemoteSystemsTempFiles/
+
+# --- Editors and OS cruft ----------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
