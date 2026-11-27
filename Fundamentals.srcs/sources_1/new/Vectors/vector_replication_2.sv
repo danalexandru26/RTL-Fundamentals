@@ -1,5 +1,5 @@
 module top_module_vec_replicate_2(
-    inout a, b, c, d, e,
+    input a, b, c, d, e,
     output [24:0] out
 );
 
@@ -10,5 +10,5 @@ module top_module_vec_replicate_2(
     assign vector = {5{a,b,c,d,e}};
 
     assign out = ~(merger ^ vector);
-    
+
 endmodule

@@ -1,5 +1,5 @@
 module top_module_vec_replicate(
-    inout [7:0] in,
+    input [7:0] in,
     output [31:0] out
 );
 
