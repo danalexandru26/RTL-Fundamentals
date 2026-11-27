@@ -1,0 +1,20 @@
+[
+  {
+    "severity": "ERROR",
+    "message": "Project target 'Fundamentals/vivado' is not compiled",
+    "path": "file:///d:/FPGA_Dev/Digilent/Zynq-7020/SystemVerilog/Fundamentals/project.sigasi",
+    "beginLine": 4,
+    "beginColumn": 9,
+    "endLine": 4,
+    "endColumn": 17
+  },
+  {
+    "severity": "WARNING",
+    "message": "Project target 'Fundamentals/vivado' does not configure any libraries with HDL files",
+    "path": "file:///d:/FPGA_Dev/Digilent/Zynq-7020/SystemVerilog/Fundamentals/project.sigasi",
+    "beginLine": 4,
+    "beginColumn": 9,
+    "endLine": 4,
+    "endColumn": 17
+  }
+]
