@@ -1,6 +1,6 @@
 module top_module_inverter(
     input a,
-    output out;
+    output out
 );
 
     assign out = ~a;
