@@ -31,8 +31,6 @@ module tb_bit_sum;
         end else begin
             $display("Signed sum correct. Expected: %b, Got: %b", expected_s, sum_s);
         end
-        
-
         return 1;
     endfunction;
 
