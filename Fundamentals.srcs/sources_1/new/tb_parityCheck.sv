@@ -20,7 +20,6 @@ module tb_parityCheck;
             #10;
             $display("Input: %b, RX Error: %b", tx, rx_error);
         end
-
         $finish;
     end
 endmodule
