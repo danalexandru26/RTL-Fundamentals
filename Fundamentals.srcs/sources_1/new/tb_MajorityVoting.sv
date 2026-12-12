@@ -26,6 +26,14 @@ module tb_MajorityVoting;
         end
     endtask;
 
+    task agree_test();
+        a = 8'h5A; b = 8'h5A; c = 8'h5A; // all equal -> vote 5A, disagree 00, any_disagree 0
+        #10;
+
+        a = 8'h5A; b = 8'h5A; c = 8'h5B; // c differs in bit 0 -> vote 5A, disagree 01, any_disagree 1
+        #10;
+    endtask;
+
     task initialize_signals();
         {a, b, c} = '0;
         #1;
@@ -34,5 +42,7 @@ module tb_MajorityVoting;
     initial begin
        initialize_signals();
        random_test();
+       agree_test();
+       $finish;
     end
 endmodule
