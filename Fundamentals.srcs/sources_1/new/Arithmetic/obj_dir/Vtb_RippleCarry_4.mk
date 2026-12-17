@@ -2,9 +2,9 @@
 # DESCRIPTION: Verilator output: Makefile for building Verilated archive or executable
 #
 # Execute this makefile from the object directory:
-#    make -f Vtb_FullAdder.mk
+#    make -f Vtb_RippleCarry_4.mk
 
-default: Vtb_FullAdder
+default: Vtb_RippleCarry_4
 
 ### Constants...
 # Perl executable (from $PERL, defaults to 'perl' if not set)
@@ -32,11 +32,11 @@ VM_SC_TARGET_ARCH = mingw32
 
 ### Vars...
 # Module prefix (from --prefix)
-VM_MODPREFIX = Vtb_FullAdder
+VM_MODPREFIX = Vtb_RippleCarry_4
 # Design prefix (from --prefix)
-VM_PREFIX = Vtb_FullAdder
+VM_PREFIX = Vtb_RippleCarry_4
 # Design header include, for '#include VM_PREFIX_INCLUDE' (from --prefix)
-VM_PREFIX_INCLUDE = <Vtb_FullAdder.h>
+VM_PREFIX_INCLUDE = <Vtb_RippleCarry_4.h>
 # User CFLAGS (from -CFLAGS on Verilator command line)
 VM_USER_CFLAGS = \
   -fno-declone-ctor-dtor \
@@ -58,7 +58,7 @@ VM_USER_DIR = \
 
 ### Default rules...
 # Include list of all generated classes
-include Vtb_FullAdder_classes.mk
+include Vtb_RippleCarry_4_classes.mk
 # Include global rules
 include $(VERILATOR_ROOT)/include/verilated.mk
 
@@ -67,7 +67,7 @@ VPATH += $(VM_USER_DIR)
 
 
 ### Link rules... (from --exe)
-Vtb_FullAdder: $(VK_USER_OBJS) $(VK_GLOBAL_OBJS) $(VM_PREFIX)__ALL.a $(VM_USER_LDLIBS_FILES)
+Vtb_RippleCarry_4: $(VK_USER_OBJS) $(VK_GLOBAL_OBJS) $(VM_PREFIX)__ALL.a $(VM_USER_LDLIBS_FILES)
 	$(LINK) $(LDFLAGS) $(filter-out $(VM_USER_LDLIBS_FILES),$^) $(LOADLIBES) $(LDLIBS) $(LIBS) $(SC_LIBS) -o $@
 
 # Verilated -*- Makefile -*-

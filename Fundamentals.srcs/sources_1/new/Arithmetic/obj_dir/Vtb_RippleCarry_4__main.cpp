@@ -2,7 +2,7 @@
 // DESCRIPTION: Verilator output: main() simulation loop, created with --main
 
 #include "verilated.h"
-#include "Vtb_FullAdder.h"
+#include "Vtb_RippleCarry_4.h"
 
 //======================
 
@@ -14,7 +14,7 @@ int main(int argc, char** argv, char**) {
     contextp->commandArgs(argc, argv);
 
     // Construct the Verilated model, from Vtop.h generated from Verilating
-    const std::unique_ptr<Vtb_FullAdder> topp{new Vtb_FullAdder{contextp.get(), ""}};
+    const std::unique_ptr<Vtb_RippleCarry_4> topp{new Vtb_RippleCarry_4{contextp.get(), ""}};
 
     // Simulate until $finish
     while (VL_LIKELY(!contextp->gotFinish())) {

@@ -76,7 +76,6 @@ module tb_FullAdder();
 
         initialize();
         stimulus();
-        #100;
         $finish;
     end
 endmodule;
