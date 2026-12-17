@@ -5,6 +5,9 @@
 #  Ignore: everything Vivado regenerates
 # =============================================================================
 
+# --- Verilator generated project directories ---------------------------------
+obj_dir/
+
 # --- Vivado generated project directories ------------------------------------
 *.cache/
 *.runs/
