@@ -1,6 +1,5 @@
 /*verilator lint_off UNUSEDSIGNAL */
 /* verilator lint_off UNUSEDPARAM */
-
 `timescale 1ns / 1 ps
 
 module tb_FullAdder();
