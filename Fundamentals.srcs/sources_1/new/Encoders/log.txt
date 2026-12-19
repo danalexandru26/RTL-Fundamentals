@@ -1,0 +1,154 @@
+Correct valid signal. Expected: 0. Got: 0
+Correct valid signal. Expected: 1. Got: 1
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00000010. Expected: 001. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00000011. Expected: 001. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00000100. Expected: 010. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00000101. Expected: 010. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00000110. Expected: 010. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00000111. Expected: 010. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00001000. Expected: 011. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00001001. Expected: 011. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00001010. Expected: 011. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00001011. Expected: 011. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00001100. Expected: 011. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00001101. Expected: 011. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00001110. Expected: 011. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00001111. Expected: 011. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00010000. Expected: 100. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00010001. Expected: 100. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00010010. Expected: 100. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00010011. Expected: 100. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00010100. Expected: 100. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00010101. Expected: 100. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00010110. Expected: 100. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00010111. Expected: 100. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00011000. Expected: 100. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00011001. Expected: 100. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00011010. Expected: 100. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00011011. Expected: 100. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00011100. Expected: 100. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00011101. Expected: 100. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00011110. Expected: 100. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00011111. Expected: 100. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00100000. Expected: 101. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00100001. Expected: 101. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00100010. Expected: 101. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00100011. Expected: 101. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00100100. Expected: 101. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00100101. Expected: 101. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00100110. Expected: 101. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00100111. Expected: 101. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00101000. Expected: 101. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00101001. Expected: 101. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00101010. Expected: 101. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00101011. Expected: 101. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00101100. Expected: 101. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00101101. Expected: 101. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00101110. Expected: 101. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00101111. Expected: 101. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00110000. Expected: 101. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00110001. Expected: 101. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00110010. Expected: 101. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00110011. Expected: 101. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00110100. Expected: 101. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00110101. Expected: 101. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00110110. Expected: 101. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00110111. Expected: 101. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00111000. Expected: 101. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00111001. Expected: 101. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00111010. Expected: 101. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00111011. Expected: 101. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00111100. Expected: 101. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00111101. Expected: 101. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00111110. Expected: 101. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 00111111. Expected: 101. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 01000000. Expected: 110. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 01000001. Expected: 110. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 01000010. Expected: 110. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 01000011. Expected: 110. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 01000100. Expected: 110. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 01000101. Expected: 110. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 01000110. Expected: 110. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 01000111. Expected: 110. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 01001000. Expected: 110. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 01001001. Expected: 110. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 01001010. Expected: 110. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 01001011. Expected: 110. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 01001100. Expected: 110. Got: 000
+Correct valid signal. Expected: 1. Got: 1
+Invalid priority encoder index. Input: 01001101. Expected: 110. Got: 000
