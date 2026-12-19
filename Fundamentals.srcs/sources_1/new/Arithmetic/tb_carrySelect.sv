@@ -39,7 +39,7 @@ module tb_carrySelect();
 
     initial begin
         $dumpfile("carrySelect.vcd");
-        $dumpvars(0, tb_FullAdder);
+        $dumpvars(0, tb_carrySelect);
 
         for(int i = 0; i < 131072; ++i) begin
             a = i[16:9];
